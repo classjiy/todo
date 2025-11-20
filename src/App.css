@@ -1,0 +1,44 @@
+.inner { 
+  max-width: 500px; 
+  margin: 10px auto; 
+}
+h1 { 
+  background: linear-gradient(to right,#3466ff,#9866ff); 
+  color: #fff; 
+  padding: 10px;
+  text-align: center;
+  font-size: 25px;
+  border-radius: 5px;
+}
+.add {
+  display: grid;
+  grid-template-columns: auto 50px;
+  gap: 10px;
+  margin: 10px 0;
+  height: 50px;
+}
+.add input {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+}
+.add button {
+  background: #9866ff url(/public/plus.svg);
+  border: 0;
+  font-size: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.item {
+  background: #eee;
+  border-top: 1px solid #ccc;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: auto 30px;
+}
+.item button {
+  background: url(/public/del.svg) no-repeat center;
+  border: 0;
+  font-size: 0;
+  cursor: pointer;
+}
